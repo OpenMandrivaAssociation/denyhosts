@@ -1,6 +1,6 @@
 Name:       denyhosts
 Version:    2.6
-Release:    3
+Release:    4
 Summary:    A script to help thwart ssh server attacks
 
 Group:      Networking/Other
