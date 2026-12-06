@@ -37,10 +37,10 @@ be sent to a system admin.
 
 %prep
 %setup -q -n DenyHosts-%{version}
-%patch0 -p0 -b .config
-%patch1 -p0 -b .setup
-%patch2 -p0 -b .daemon-control
-%patch10 -p1 -b .regex
+%patch 0 -p0 -b .config
+%patch 1 -p0 -b .setup
+%patch 2 -p0 -b .daemon-control
+%patch 10 -p1 -b .regex
 
 cp %{SOURCE6} .
 
